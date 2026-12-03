@@ -53,5 +53,6 @@ def test_page_metadata_accessibility_and_reduced_motion():
     assert 'href="#main"' in html and 'id="main"' in html
     assert "prefers-reduced-motion: reduce" in css
     assert "aria-expanded" in html
-    assert "Task-Manager-App" in html
+    assert "Source repository is private" in html
+    assert "Task-Manager-App" not in html
     assert "stock-portfolio-manager-web-app" in html
