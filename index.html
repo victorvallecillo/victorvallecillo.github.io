@@ -45,7 +45,7 @@
             <p class="hero-intro">
               I’ve been a lifeguard, a firefighter, and a boarding assistant. In each job, I learned to notice what’s changing, stay calm, and make the next step clear. I’m bringing that into IT support.
             </p>
-            <p class="hero-now"><span class="now-mark" aria-hidden="true"></span><span><strong>Right now:</strong> Harvard’s CS50, a 25-user Microsoft 365 lab, and Python tools that preview file changes before applying them.</span></p>
+            <p class="hero-now"><span class="now-mark" aria-hidden="true"></span><span><strong>Right now:</strong> Harvard’s CS50 and a set of practical IT support projects, including Python tools that preview file changes before applying them.</span></p>
             <div class="hero-actions">
               <a class="button button-light" href="#work">See what I’m building <span aria-hidden="true">↓</span></a>
               <a class="hero-text-link" href="https://www.linkedin.com/in/victor-vallecillo-valero-3710113a6/" target="_blank" rel="noreferrer">LinkedIn profile <span aria-hidden="true">↗</span></a>
@@ -74,25 +74,25 @@
           <p class="section-kicker">Things I’ve made</p>
           <h2 id="work-title">Projects built around practical IT work.</h2>
           </div>
-          <p class="section-aside">A Microsoft 365 sandbox, a ticket queue, and Python tools that show what they’ll do before they do it.</p>
+          <p class="section-aside">An M365 admin lab, a ticket queue, and Python tools that show what they’ll do before they do it.</p>
         </div>
 
         <div class="project-grid">
           <article class="project-card project-m365 project-feature" data-reveal>
             <div class="project-art m365-art" aria-hidden="true">
-              <div class="art-topline"><span>tenant / E5 sandbox</span><span class="art-live"><i></i> active</span></div>
+              <div class="art-topline"><span>tenant / E5 sandbox</span><span class="art-live"><i></i> lab notes</span></div>
               <div class="tenant-flow"><span>People</span><b>›</b><span>Roles</span><b>›</b><span>Access</span></div>
-              <div class="tenant-stats"><div><strong>25</strong><span>sample users</span></div><div><strong>06</strong><span>access policies</span></div></div>
+              <div class="tenant-stats"><div><strong>24</strong><span>sample users</span></div><div><strong>06</strong><span>access policies</span></div></div>
               <div class="art-rule"></div>
               <div class="art-foot"><span>Entra ID</span><span>Intune</span><span>Exchange</span></div>
             </div>
             <div class="project-copy">
               <p class="project-category">Microsoft 365 · Identity and devices</p>
               <h3>M365 Admin Lab</h3>
-              <p>In a 25-user Microsoft 365 E5 sandbox, I’ve been testing how identity, devices, and email fit together. I set least-privilege admin roles, six Conditional Access policies, Intune rules, and documented the joiner, mover, and leaver steps.</p>
+              <p>My lab notes cover the day-to-day overlap between identity, devices, and email: least-privilege roles, Conditional Access, Intune rules, and the joiner, mover, and leaver process.</p>
               <details class="project-details">
                 <summary>A few details <span aria-hidden="true">+</span></summary>
-                <div class="details-content"><p>The lab includes scripted joiner, mover, and leaver steps, MFA enforcement, legacy sign-in blocking, device compliance, and BYOD app protection.</p></div>
+                <div class="details-content"><p>The repository includes configuration examples, support cases, and a read-only PowerShell inventory export. Write-capable examples are documented for a test tenant and should be reviewed before use.</p></div>
               </details>
               <a class="repo-link" href="https://github.com/victorvallecillo/m365-admin-lab" target="_blank" rel="noreferrer">Read my lab notes <span aria-hidden="true">↗</span></a>
               <a class="repo-link" href="https://github.com/victorvallecillo/m365-admin-lab/blob/main/support-cases/compliant-device-access.md" target="_blank" rel="noreferrer">See a support scenario <span aria-hidden="true">↗</span></a>
@@ -114,7 +114,7 @@
               <p>I built the kind of ticket flow I’d want on a support desk: priority first, quick filters, clear ownership, and comments that stay with the case.</p>
               <details class="project-details">
                 <summary>How it works <span aria-hidden="true">+</span></summary>
-                <div class="details-content"><p>Tickets can be filtered by status, priority, category, or search. A JSON endpoint at <code>/api/metrics</code> exposes the dashboard counts.</p></div>
+                <div class="details-content"><p>The demo supports ticket search, status and priority changes, response-target tracking, threaded comments, CSV export, and a JSON metrics endpoint.</p></div>
               </details>
               <a class="repo-link" href="https://github.com/victorvallecillo/it-helpdesk-dashboard" target="_blank" rel="noreferrer">Explore the code <span aria-hidden="true">↗</span></a>
             </div>
@@ -139,6 +139,27 @@
               <a class="repo-link" href="https://github.com/victorvallecillo/it-automation-toolkit" target="_blank" rel="noreferrer">Browse the toolkit <span aria-hidden="true">↗</span></a>
             </div>
           </article>
+        </div>
+
+        <div class="more-work" data-reveal>
+          <div class="more-work-heading">
+            <p class="section-kicker">More application work</p>
+            <p>Two app builds that helped me practise full-stack workflows.</p>
+          </div>
+          <div class="more-project-grid">
+            <article class="more-project">
+              <p class="project-category">Flask · SQLite · JavaScript</p>
+              <h3>TimeFlow</h3>
+              <p>A personal task planner with search, weekly calendar, account sign-in, and a focus timer.</p>
+              <a class="repo-link" href="https://github.com/victorvallecillo/Task-Manager-App" target="_blank" rel="noreferrer">See TimeFlow <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="more-project">
+              <p class="project-category">Flask · SQLite · API integration</p>
+              <h3>Stock Portfolio Manager</h3>
+              <p>A simulated portfolio app with quotes, buy and sell workflows, transaction history, and CSV export.</p>
+              <a class="repo-link" href="https://github.com/victorvallecillo/stock-portfolio-manager-web-app" target="_blank" rel="noreferrer">See the portfolio app <span aria-hidden="true">↗</span></a>
+            </article>
+          </div>
         </div>
       </section>
 
